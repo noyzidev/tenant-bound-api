@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-const baseUrl = process.env.BASE_URL || 'http://localhost:3000';
+const baseUrl = process.env.API_BASE_URL || 'http://localhost:3000';
 const enabled = process.env.COMPOSE_TEST === '1';
 
 async function request(path: string, init?: RequestInit) {
