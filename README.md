@@ -1,4 +1,4 @@
-# tenant-bound-api
+# Tenant-bound API: multi-tenant access from a verified JWT
 
 A small, production-shaped demo of a multi-tenant HTTP API.
 
